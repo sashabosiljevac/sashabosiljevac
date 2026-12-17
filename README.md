@@ -22,7 +22,7 @@ Hi, I'm Sasha Alexander Bosiljevac, usually written Sasha Bosiljevac.
 - [Substack](https://sashabosiljevac.substack.com/)
 - [Telegraph](https://telegra.ph/Sasha-Alexander-Bosiljevac-12-07)
 - [Telegraph: official list](https://telegra.ph/Sasha-Bosiljevac-12-07)
-- [YouTube: official introduction (video)](https://www.youtube.com/watch?v=1BQ3Id4RYEs)
+- [YouTube: official introduction (video)](https://www.youtube.com/watch?v=gz7d10ptZyI)
 - [Substack: About Sasha Alexander Bosiljevac](https://sashabosiljevac.substack.com/p/about-sasha-alexander-bosiljevac)
 
 ### Repositories
