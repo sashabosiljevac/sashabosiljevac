@@ -15,7 +15,7 @@ Hi, I'm Sasha Alexander Bosiljevac, usually written Sasha Bosiljevac.
 
 ### Profiles
 
-[X](https://x.com/sashabosiljevac) · [Instagram](https://www.instagram.com/sashabosiljevac/) · [YouTube](https://www.youtube.com/@sashabosiljevac) · [Threads](https://www.threads.com/@sashabosiljevac) · [Bluesky](https://bsky.app/profile/sashabosiljevac.pages.dev)
+[X](https://x.com/sashabosiljevac) · [Instagram](https://www.instagram.com/sashabosiljevac/) · [YouTube](https://www.youtube.com/@sashabosiljevac) · [Threads](https://www.threads.com/@sashabosiljevac) · [Bluesky](https://bsky.app/profile/sashabosiljevac.pages.dev) · [DEV](https://dev.to/sashabosiljevac)
 
 ### Articles and video
 
